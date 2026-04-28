@@ -1,0 +1,1 @@
+export const siteData = JSON.parse("{\"base\":\"/my-notes-site/\",\"lang\":\"zh-CN\",\"title\":\"个人笔记\",\"description\":\"个人笔记--记录学习过程中的一些知识点\",\"head\":[],\"locales\":{\"/\":{\"lang\":\"zh-CN\",\"title\":\"个人笔记\",\"description\":\"个人笔记--记录学习过程中的一些知识点\"}}}")
